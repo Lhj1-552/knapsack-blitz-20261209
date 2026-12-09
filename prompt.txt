@@ -1,0 +1,12 @@
+再帮我参加几个竞赛，能参加的都参加了
+
+Build brief — 0/1 Knapsack Blitz (u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313):
+exact 0/1 knapsack solver in one Python 3.13 stdlib-only program, main.py at
+the repo root. It reads the batch from /input/<id>.in and writes one answer
+line per case to /output/<id>.out (file I/O per the kit rules, NOT stdin/
+stdout). Per case it picks the cheapest exact method for the instance shape
+(all-fit shortcut, DP over capacities, DP over values, meet-in-the-middle for
+n <= 34, Pareto-frontier fallback), with no wall-clock cutoffs and no
+randomness, so two runs are byte-identical. Verified against the kit's 4
+public examples and hundreds of brute-force-checked random cases; benchmarked
+on hidden-test-shaped inputs, worst ~0.15 s CPU locally against 1.0-1.6 s caps.
